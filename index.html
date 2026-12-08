@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agri Intelligence</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Agri Intelligence</h1><p>Leaf health, crop planning and farmer schemes</p></header>
+<main>
+<form id="auth" class="card row">
+  <input name="username" placeholder="Username" required minlength="3">
+  <input name="password" type="password" placeholder="Password (8+ characters)" required minlength="8">
+  <button value="login">Log in</button><button value="register" class="alt">Register</button>
+</form>
+<nav>
+  <button data-tab="disease" class="on">Leaf disease</button><button data-tab="crop">Crop advisor</button>
+  <button data-tab="schemes">Schemes</button><button data-tab="history">History</button>
+</nav>
+<p id="msg" role="status"></p>
+
+<section id="disease" class="card">
+  <form id="leaf"><input type="file" name="file" accept="image/*" required><button>Check leaf</button></form>
+  <img id="preview" alt="Selected leaf" hidden><div class="out"></div>
+</section>
+
+<section id="crop" class="card" hidden>
+  <form id="farm" class="grid">
+    <label>Nitrogen (N)<input name="N" type="number" step="any" value="90" required></label>
+    <label>Phosphorus (P)<input name="P" type="number" step="any" value="42" required></label>
+    <label>Potassium (K)<input name="K" type="number" step="any" value="43" required></label>
+    <label>Soil pH<input name="ph" type="number" step="any" value="6.5" required></label>
+    <label>Temperature (°C)<input name="temperature" type="number" step="any" value="21" required></label>
+    <label>Humidity (%)<input name="humidity" type="number" step="any" value="82" required></label>
+    <label>Rainfall (mm)<input name="rainfall" type="number" step="any" value="203" required></label>
+    <label>Area (hectares)<input name="area_hectares" type="number" step="any" value="2" required></label>
+    <label>Water availability<select name="water"><option>medium</option><option>low</option><option>high</option></select></label>
+    <label>Land<select name="land"><option value="well_drained">Well drained</option><option value="waterlogged">Waterlogged</option></select></label>
+    <button>Recommend crops</button>
+  </form><div class="out"></div>
+</section>
+
+<section id="schemes" class="card" hidden>
+  <form id="find" class="row">
+    <select name="situation"><option value="normal">Normal season</option><option value="summer">Summer</option>
+      <option value="dry_drought">Dry drought</option><option value="wet_drought">Wet drought (excess rain)</option></select>
+    <label class="check"><input type="checkbox" name="woman"> I am a woman farmer</label>
+    <button>Find schemes</button>
+  </form>
+  <p class="note">Checked December 2026. Confirm current rules at the source before applying.</p><div class="out"></div>
+</section>
+
+<section id="history" class="card" hidden><div class="out"></div></section>
+</main>
+<script src="app.js"></script>
+</body></html>

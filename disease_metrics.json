@@ -1,0 +1,7 @@
+{
+  "classes": 38,
+  "images": 5700,
+  "test_images": 1140,
+  "accuracy": 0.964,
+  "macro_f1": 0.964
+}

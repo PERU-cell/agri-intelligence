@@ -1,0 +1,128 @@
+[
+  {
+    "name": "PM-KISAN",
+    "benefit": "Rs 6,000 a year in three instalments",
+    "eligibility": "Eligible farmer families; exclusions apply",
+    "situations": [
+      "normal",
+      "summer",
+      "dry_drought",
+      "wet_drought"
+    ],
+    "women_focus": false,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665884101.pdf"
+  },
+  {
+    "name": "Pradhan Mantri Fasal Bima Yojana (crop insurance)",
+    "benefit": "Farmer premium at most 2% Kharif, 1.5% Rabi, 5% commercial/horticulture. Covers drought and dry spells, floods; prevented sowing up to 25% of sum insured",
+    "eligibility": "Notified crops and areas, including tenant farmers and sharecroppers. Enrol before the deadline. Helpline 14447",
+    "situations": [
+      "normal",
+      "dry_drought",
+      "wet_drought"
+    ],
+    "women_focus": false,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+  },
+  {
+    "name": "Kisan Credit Card",
+    "benefit": "Short-term loans up to Rs 3 lakh at 7%, 4% with timely repayment; collateral-free up to Rs 2 lakh",
+    "eligibility": "Owner cultivators, tenant farmers, sharecroppers, SHGs",
+    "situations": [
+      "normal",
+      "summer",
+      "dry_drought",
+      "wet_drought"
+    ],
+    "women_focus": false,
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238004&reg=3&lang=1"
+  },
+  {
+    "name": "Per Drop More Crop (drip and sprinkler)",
+    "benefit": "55% assistance for small and marginal farmers, 45% for others, up to 5 hectares",
+    "eligibility": "Apply through the state agriculture or horticulture department",
+    "situations": [
+      "normal",
+      "summer",
+      "dry_drought"
+    ],
+    "women_focus": false,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9732_20260829_12330401.pdf"
+  },
+  {
+    "name": "PM-KUSUM (solar pumps)",
+    "benefit": "Support for solar irrigation pumps",
+    "eligibility": "Subsidy and eligibility vary; check with the state agency",
+    "situations": [
+      "normal",
+      "summer",
+      "dry_drought"
+    ],
+    "women_focus": false,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665884101.pdf"
+  },
+  {
+    "name": "State Disaster Response Fund relief",
+    "benefit": "Input assistance for crop loss in a notified calamity",
+    "eligibility": "Depends on the state's declaration and current norms; ask the revenue or agriculture office",
+    "situations": [
+      "dry_drought",
+      "wet_drought"
+    ],
+    "women_focus": false,
+    "source": "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW151"
+  },
+  {
+    "name": "PM Kisan Maandhan (pension)",
+    "benefit": "Rs 3,000 a month after age 60 (contributory)",
+    "eligibility": "Small and marginal farmers aged 18 to 40",
+    "situations": [
+      "normal"
+    ],
+    "women_focus": false,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665884101.pdf"
+  },
+  {
+    "name": "Namo Drone Didi",
+    "benefit": "80% assistance up to Rs 8 lakh for a drone package",
+    "eligibility": "Women self-help groups. Confirm that applications are still open",
+    "situations": [
+      "normal"
+    ],
+    "women_focus": true,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026323831801.pdf"
+  },
+  {
+    "name": "Farm machinery subsidy (SMAM), drones",
+    "benefit": "50% assistance up to Rs 5 lakh for drone purchase",
+    "eligibility": "Women farmers and other priority groups",
+    "situations": [
+      "normal"
+    ],
+    "women_focus": true,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026323831801.pdf"
+  },
+  {
+    "name": "Agricultural Marketing Infrastructure",
+    "benefit": "Subsidy of 25% in plain areas, 33.33% in North-Eastern and hilly areas",
+    "eligibility": "Women farmers setting up marketing infrastructure",
+    "situations": [
+      "normal"
+    ],
+    "women_focus": true,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026323831801.pdf"
+  },
+  {
+    "name": "ATMA Farm Women's Food Security Groups",
+    "benefit": "Rs 25,000 per group for training and inputs",
+    "eligibility": "Groups of farm women",
+    "situations": [
+      "normal",
+      "summer",
+      "dry_drought",
+      "wet_drought"
+    ],
+    "women_focus": true,
+    "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026323831801.pdf"
+  }
+]
